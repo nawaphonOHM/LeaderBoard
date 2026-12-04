@@ -34,11 +34,11 @@
   "devDependencies": {
     "@angular-devkit/core": "22.3.0",
     "@angular-devkit/schematics": "22.3.0",
-    "@angular/build": "22.2.5",
+    "@angular/build": "22.2.4",
     "@angular/cli": "22.3.0",
     "@angular/compiler-cli": "22.3.0",
-    "@nx/angular": "24.1.0",
-    "@nx/workspace": "24.1.0",
+    "@nx/angular": "24.1.1",
+    "@nx/workspace": "24.1.1",
     "@playwright/test": "1.65.1",
     "@schematics/angular": "22.3.0",
     "@types/jasmine": "7.0.0",
@@ -50,7 +50,7 @@
     "karma-coverage": "2.2.1",
     "karma-jasmine": "5.1.0",
     "karma-jasmine-html-reporter": "2.2.0",
-    "nx": "24.0.6",
+    "nx": "24.1.1",
     "prettier": "3.10.1",
     "source-map-explorer": "2.5.3",
     "typescript": "6.0.3"
