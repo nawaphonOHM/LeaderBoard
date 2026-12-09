@@ -39,7 +39,7 @@
     "@angular/compiler-cli": "22.3.2",
     "@nx/angular": "24.1.1",
     "@nx/workspace": "24.1.1",
-    "@playwright/test": "1.65.1",
+    "@playwright/test": "1.65.2",
     "@schematics/angular": "22.3.0",
     "@types/jasmine": "7.0.0",
     "@types/node": "26.6.11",
